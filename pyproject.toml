@@ -74,7 +74,7 @@ openai-agents = [
 # stable 0.x line (still pre-1.0 upstream; minor upper bound so a breaking 1.x
 # cut doesn't silently land). Migrate the upper bound in .
 anthropic = [
-    "anthropic>=0.40,<1",
+    "anthropic>=0.40,<2",
 ]
 # Sidecar/gRPC mode . Pins the tested-minimum grpcio +
 # protobuf; grpcio-tools is dev-side only (proto stub regen).  runtime
